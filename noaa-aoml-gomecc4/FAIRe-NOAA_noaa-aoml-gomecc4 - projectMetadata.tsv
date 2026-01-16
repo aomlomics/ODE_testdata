@@ -119,6 +119,7 @@ R	Bioinformatics	screen_other
 R	Bioinformatics	otu_raw_description	No filtering outside of dada2 default ASV denoising.		
 R	Bioinformatics	otu_final_description		"Merged 2 sequencing runs. Removal of ASVs assigned to Chloroplast, Mitochondria, and Eukaryota, and unassigned past the domain level. Removal of control samples and those with < 5000 reads, removed ASVs only observed once."	"Removal of ASVs assigned to non-protist taxa, metazoa, and unassigned past the domain level. Removal of control samples and those with < 3000 reads, removed ASVs only observed once."
 O	Bioinformatics	bioinfo_method_additional			
+O	Sample Information	short_name	noaa-aoml-gomecc4		
 O	User defined	expedition_id	GOMECC-4 (2021)		
 O	User defined	ship_crs_expocode	WBTSRHB		
 O	User defined	woce_sect	RB2103		

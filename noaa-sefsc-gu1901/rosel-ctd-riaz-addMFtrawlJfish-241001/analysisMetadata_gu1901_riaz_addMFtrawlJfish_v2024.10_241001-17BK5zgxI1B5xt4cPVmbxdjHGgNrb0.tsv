@@ -1,7 +1,7 @@
 requirement_level_code	section	term_name	values
 M	Project	project_id	noaa-sefsc-gu1901
-M	PCR	assay_name	Fish-12S-MiFish-Miya-Stoeckle
-M	Bioinformatics	analysis_run_name	rosel-ctd-mifish-addMFtrawlJfish-241001
+M	PCR	assay_name	Fish-12S-Riaz
+M	Bioinformatics	analysis_run_name	rosel-ctd-riaz-addMFtrawlJfish-241001
 -	Bioinformatics	sop_bioinformatics	https://github.com/aomlomics/tourmaline/releases/tag/v1.1.1
 R	Bioinformatics	trim_method	qiime2-2023.5; Cutadapt 
 R	Bioinformatics	trim_param	"Trim forward reads of reverse complement of reverse primer, and reverse reads of reverse complement of forward primer. Then trim forward reads of forward primer, and reverse reads of reverse primer. "
@@ -22,7 +22,7 @@ R	Bioinformatics	min_reads_cutoff	1
 R	Bioinformatics	min_reads_cutoff_unit	reads
 R	Bioinformatics	min_reads_tool	qiime2-2023.5; DADA2 1.26.0
 HR	Bioinformatics	otu_db	custom
-O	Bioinformatics	otu_db_custom	rc_12S_efc_fish-addSI_MF_trawl_J-mifish-taxa-derepU
+O	Bioinformatics	otu_db_custom	rc-fish-addMF1023-addtrawl-addJ-12S-riaz-taxa-derepU
 HR	Bioinformatics	tax_assign_cat	sequence composition
 HR	Bioinformatics	otu_seq_comp_appr	qiime2-2023.5; naive-bayes classifier; scikit-learn 0.24.1
 R	Bioinformatics	tax_class_id_cutoff	not applicable
@@ -33,10 +33,10 @@ HR	Bioinformatics	screen_contam_method	All non-Delphinidae mammal ASVs were remo
 R	Bioinformatics	screen_geograph_method	"If a taxa assignment was to a non-native taxa over an identical native taxa, the native taxa was chosen or the assignment was collapsed back to genus"
 R	Bioinformatics	screen_nontarget_method	All non-Delphinidae mammal ASVs were removed
 R	Bioinformatics	screen_other	
-R	Bioinformatics	otu_raw_description	"Removed ASVs shorter than 100 bp, All non-Delphinidae mammal ASVs were removed"
+R	Bioinformatics	otu_raw_description	All non-Delphinidae mammal ASVs were removed
 R	Bioinformatics	otu_final_description	
 O	Bioinformatics	bioinfo_method_additional	
-R	Bioinformatics	discard_untrimmed	missing: not provided
+R	Bioinformatics	discard_untrimmed	missing: not collected
 R	Bioinformatics	qiime2_version	qiime2-2023.5
 R	Bioinformatics	tourmaline_asv_method	dada2pe
 R	Bioinformatics	dada2_trunc_len_f	0
@@ -57,7 +57,7 @@ R	Bioinformatics	deblur_indel_max	not applicable
 R	Bioinformatics	deblur_min_reads	not applicable
 R	Bioinformatics	deblur_min_size	not applicable
 R	Bioinformatics	repseqs_min_abundance	0
-R	Bioinformatics	repseqs_min_length	100
+R	Bioinformatics	repseqs_min_length	50
 R	Bioinformatics	repseqs_max_length	500
 R	Bioinformatics	repseqs_min_prevalence	0
 R	Bioinformatics	skl_confidence	0.7

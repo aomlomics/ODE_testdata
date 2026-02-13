@@ -1,4 +1,4 @@
-requirement_level_code	section	term_name	project_level	Bacteria-16S-V4V5-Parada	Eukarya-18S-V9-Lane-Medlin
+requirement_level_code	section	term_name	project_level	Universal-SSU-V4V5-Parada	Eukarya-18S-V9-Lane-Medlin
 M	Project	recordedBy	Luke Thompson		
 R	Project	recordedByID	https://orcid.org/0000-0002-3911-1280		
 M	Project	project_contact	Luke Thompson		
@@ -27,7 +27,7 @@ M	PCR	pcr_0_1		1	1
 O	PCR	inhibition_check_0_1		0	0
 O	PCR	inhibition_check		not applicable	not applicable
 O	PCR	thermocycler		Eppendorf Mastercycler Nexus Thermal Cycler	Eppendorf Mastercycler Nexus Thermal Cycler
-M	PCR	assay_name	Bacteria-16S-V4V5-Parada | Eukarya-18S-V9-Lane-Medlin	Bacteria-16S-V4V5-Parada	Eukarya-18S-V9-Lane-Medlin
+M	PCR	assay_name	Universal-SSU-V4V5-Parada | Eukarya-18S-V9-Lane-Medlin	Universal-SSU-V4V5-Parada	Eukarya-18S-V9-Lane-Medlin
 R	PCR	assay_validation		not provided	not provided
 M	PCR	targetTaxonomicAssay		Prokarya	Eukarya
 R	PCR	targetTaxonomicScope		Bacteria | Archaea | chloroplasts | mitochondria	phytoplankton | zooplankton
@@ -124,3 +124,4 @@ O	User defined	expedition_id	GOMECC-4 (2021)
 O	User defined	ship_crs_expocode	WBTSRHB		
 O	User defined	woce_sect	RB2103		
 O	User defined	bioproject_accession	PRJNA887898		
+M	Sample	sample_type	Water		

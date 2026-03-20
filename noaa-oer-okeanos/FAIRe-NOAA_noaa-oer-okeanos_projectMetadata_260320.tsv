@@ -1,4 +1,4 @@
-requirement_level_code	section	term_name	project_level	Eukarya-18S-V4-Stoeck-Piredda	Eukarya-18S-V9-Lane-Medlin	Fish-12S-MiFish-Miya	Metazoa-COI-Leray-Geller
+requirement_level_code	section	term_name	project_level	Eukarya-18S-V4-Stoeck-Piredda	Eukarya-18S-V9-Lane-Medlin	Fish-12S-MiFish-U-Miya	Metazoa-COI-Leray-Geller
 M	Project	recordedBy	Steven Auscavitch | Luke Thompson				
 R	Project	recordedByID	https://orcid.org/0000-0001-5777-4814 | https://orcid.org/0000-0002-3911-1280				
 M	Project	project_contact	noaa.omics@noaa.gov				
@@ -33,7 +33,7 @@ M	PCR	pcr_0_1	1
 O	PCR	inhibition_check_0_1	0				
 O	PCR	inhibition_check					
 O	PCR	thermocycler	Bio-Rad T100 Thermocycler				
-M	PCR	assay_name	Eukarya-18S-V4-Stoeck-Piredda | Eukarya-18S-V9-Lane-Medlin | Fish-12S-MiFish-Miya | Metazoa-COI-Leray-Geller	Eukarya-18S-V4-Stoeck-Piredda	Eukarya-18S-V9-Lane-Medlin	Fish-12S-MiFish-Miya	Metazoa-COI-Leray-Geller
+M	PCR	assay_name	Eukarya-18S-V4-Stoeck-Piredda | Eukarya-18S-V9-Lane-Medlin | Fish-12S-MiFish-U-Miya | Metazoa-COI-Leray-Geller	Eukarya-18S-V4-Stoeck-Piredda	Eukarya-18S-V9-Lane-Medlin	Fish-12S-MiFish-U-Miya	Metazoa-COI-Leray-Geller
 R	PCR	assay_validation					
 M	PCR	targetTaxonomicAssay		Eukarya	Eukarya	Actinopterygii	Metazoa
 R	PCR	targetTaxonomicScope		phytoplankton	phytoplankton	Also captures non-target: Bacteria	
